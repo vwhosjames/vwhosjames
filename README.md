@@ -1,4 +1,4 @@
-<!-- Header Banner (replace banner.jpg with your own banner image) -->
+<!-- Header Banner -->
 <p align="center">
   <img width="100%" src="banner.jpg" alt="vwhosjames Banner" />
 </p>
@@ -12,7 +12,10 @@
 
 <!-- Tech Stack -->
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=40&lines=My+Tech+Stack" alt="My Tech Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=40&lines=My+Tech+Stack" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=1000&color=18181B&center=true&vCenter=true&repeat=false&width=500&height=40&lines=My+Tech+Stack" alt="My Tech Stack" />
+  </picture>
 </h2>
 
 <p align="center">
@@ -49,17 +52,20 @@
 
 <!-- Connect -->
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=520&height=40&lines=Let's+Connect+and+Collaborate" alt="Let's Connect and Collaborate" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=520&height=40&lines=Let's+Connect+and+Collaborate" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1&pause=1000&color=18181B&center=true&vCenter=true&repeat=false&width=520&height=40&lines=Let's+Connect+and+Collaborate" alt="Let's Connect and Collaborate" />
+  </picture>
 </h2>
 
 <p align="center">
   <a href="mailto:narzolesjamess@gmail.com">
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>&nbsp;&nbsp;
-  <a href="https://facebook.com/vwhosjay" target="_blank">
+  <a href="https://facebook.com/vwhosjay">
     <img src="https://img.shields.io/badge/Facebook-18181B?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
   </a>&nbsp;&nbsp;
-  <a href="https://github.com/vwhosjames" target="_blank">
+  <a href="https://github.com/vwhosjames">
     <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
 </p>
@@ -68,5 +74,8 @@
 
 <!-- Footer Tagline -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1&pause=1000&color=D9E07A&center=true&vCenter=true&repeat=false&width=500&height=35&lines=%22Design.+Build.+Animate.+Repeat.%22" alt="Design. Build. Animate. Repeat." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1&pause=1000&color=D9E07A&center=true&vCenter=true&repeat=false&width=500&height=35&lines=%22Design.+Build.+Animate.+Repeat.%22" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1&pause=1000&color=5B6111&center=true&vCenter=true&repeat=false&width=500&height=35&lines=%22Design.+Build.+Animate.+Repeat.%22" alt="Design. Build. Animate. Repeat." />
+  </picture>
 </p>
