@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=30&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=880&lines=Full-Stack+Web+Developer;3rd+Year+BS+Information+Technology;Building+with+React%2C+Laravel+%26+Supabase;3D+Web+%26+Editorial+UI%2FUX+Enthusiast" />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=30&duration=3500&pause=1000&color=18181B&center=true&vCenter=true&width=880&lines=Full-Stack+Web+Developer;3rd+Year+BS+Information+Technology;Building+with+React%2C+Laravel+%26+Supabase;3D+Web+%26+Editorial+UI%2FUX+Enthusiast" alt="Typing SVG" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=30&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=880&lines=Full-Stack+Web+Developer;Bachelor+of+Science+in+Information+Technology;Building+with+React%2C+Laravel+%26+Supabase;3D+Web+%26+Editorial+UI%2FUX+Enthusiast" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=30&duration=3500&pause=1000&color=18181B&center=true&vCenter=true&width=880&lines=Full-Stack+Web+Developer;Bachelor+of+Science+in+Information+Technology;Building+with+React%2C+Laravel+%26+Supabase;3D+Web+%26+Editorial+UI%2FUX+Enthusiast" alt="Typing SVG" />
   </picture>
 </p>
 
